@@ -1,0 +1,6 @@
+{
+  "name": "Tracefold — Incident Log Analyzer",
+  "description": "Pre-process, deduplicate, and compress noisy server logs before generating a structured incident timeline, ranked root-cause hypotheses, and debugging steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
